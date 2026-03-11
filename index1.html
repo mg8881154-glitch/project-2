@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee Animation Landing Page</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#1e120c,#6b4b3e);
+color:white;
+overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+padding:60px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:48px;
+letter-spacing:2px;
+}
+
+header p{
+margin-top:10px;
+opacity:0.8;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:80px;
+flex-wrap:wrap;
+padding:40px;
+}
+
+/* COFFEE CUP */
+
+.cup{
+width:280px;
+animation:float 5s ease-in-out infinite;
+}
+
+.cup img{
+width:100%;
+border-radius:12px;
+}
+
+/* FLOAT ANIMATION */
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-25px)}
+100%{transform:translateY(0)}
+}
+
+/* STEAM */
+
+.steam{
+position:absolute;
+width:8px;
+height:60px;
+background:rgba(255,255,255,0.4);
+filter:blur(6px);
+animation:steam 3s infinite;
+}
+
+@keyframes steam{
+0%{transform:translateY(0);opacity:0}
+50%{opacity:1}
+100%{transform:translateY(-80px);opacity:0}
+}
+
+/* PRODUCT SECTION */
+
+.section{
+padding:80px 40px;
+text-align:center;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+padding:25px;
+border-radius:18px;
+width:300px;
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 28px;
+border-radius:30px;
+background:#d9a066;
+color:black;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#f5c189;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+opacity:0.7;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>☕ Coffee Product Experience</h1>
+<p>Premium AI Generated Coffee Animation</p>
+</header>
+
+<section class="hero">
+
+<div class="cup">
+<img src="start-frame.jpg" alt="coffee cup">
+</div>
+
+<div class="cup">
+<img src="end-frame.jpg" alt="coffee cup">
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Our Coffee Frames</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="start-frame.jpg">
+<h3>Starting Frame</h3>
+<p>Calm floating coffee cups in warm cinematic lighting.</p>
+</div>
+
+<div class="card">
+<img src="end-frame.jpg">
+<h3>Ending Frame</h3>
+<p>Dynamic rotation and splash moment captured.</p>
+</div>
+
+</div>
+
+<a href="#" class="btn">Explore More</a>
+
+</section>
+
+<footer>
+<p>© 2026 Coffee Animation Experience</p>
+</footer>
+
+</body>
+</html>
